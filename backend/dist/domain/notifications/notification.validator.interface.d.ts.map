@@ -1,0 +1,1 @@
+{"version":3,"file":"notification.validator.interface.d.ts","sourceRoot":"","sources":["../../../src/domain/notifications/notification.validator.interface.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,aAAa,EAAE,MAAM,0BAA0B,CAAC;AAEzD,MAAM,WAAW,sBAAsB;IACnC,cAAc,CAAC,IAAI,EAAE,OAAO,CAAC,aAAa,CAAC,GAAG,IAAI,CAAC;IACnD,UAAU,CAAC,EAAE,EAAE,MAAM,GAAG,IAAI,CAAC;CAChC"}
