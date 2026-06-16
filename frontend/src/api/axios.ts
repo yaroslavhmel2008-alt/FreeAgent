@@ -2,7 +2,8 @@ import axios from 'axios';
 
 // Базова адреса ТІЛЬКИ до порту. 
 // Ніяких /api тут не пишемо, бо у тебе на бекенді не всі роути мають цей префікс.
-const API_URL = 'http://172.29.212.253:3000';
+// Читаємо адресу з .env файлу, а якщо її немає - ставимо localhost
+const API_URL: string = import.meta.env.VITE_API_URL || 'http://localhost:3000';
 
 const api = axios.create({
     baseURL: API_URL,

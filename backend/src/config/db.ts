@@ -1,9 +1,10 @@
-import {Pool} from 'pg';
+import { Pool } from 'pg';
+import 'dotenv/config';
 
 export const pool = new Pool({
-    user: 'postgres',
-    host: 'localhost',
-    database: 'freeAgent-db',
-    password: 'password',
-    port: 5432,
+    user: process.env.DB_USER || 'postgres',
+    host: process.env.DB_HOST || 'localhost',
+    database: process.env.DB_NAME || 'freeAgent-db',
+    password: process.env.DB_PASSWORD || 'password',
+    port: parseInt(process.env.DB_PORT || '5432'),
 });
